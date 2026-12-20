@@ -1,0 +1,75 @@
+/*
+ * PayPal Advanced Checkout: admin styles, inlined into the order page's PayPal
+ * transactions section (Admin/Formatters/MainDisplay.php) and the module settings.
+ */
+.ppr-table {
+    width: 100%;
+    margin-bottom: 1em;
+    border-collapse: collapse;
+}
+.ppr-table .dataTableHeadingContent {
+    padding: 0.35em 0.5em;
+    white-space: nowrap;
+}
+.ppr-table .dataTableContent {
+    padding: 0.3em 0.5em;
+    vertical-align: top;
+}
+.ppr-table .pt-caption {
+    font-weight: bold;
+    text-align: left;
+    padding: 0.4em 0;
+}
+.ppr-payments {
+    margin-top: 1em;
+}
+.ppr-pr-0 {
+    padding-right: 0 !important;
+}
+.ppr-button-row {
+    margin: 0.75em 0;
+}
+.ppr-button-row .btn {
+    margin-right: 0.35em;
+}
+.details-mismatch {
+    color: #a94442;
+    font-weight: bold;
+}
+.paypalac-isu-section {
+    margin: 0.75em 0;
+}
+
+.paypalac-isu-button {
+    display: inline-block;
+    padding: 0.4em 0.9em;
+    background-color: #2a7abd;
+    border: 1px solid #1e5f97;
+    border-radius: 3px;
+    color: #fff !important;
+    text-decoration: none;
+}
+
+.paypalac-isu-button:focus,
+.paypalac-isu-button:hover {
+    background-color: #1e5f97;
+    border-color: #184e7d;
+    color: #fff !important;
+}
+
+.paypalac-upgrade-button {
+    display: inline-block;
+    padding: 0.4em 0.9em;
+    background-color: #2a7abd;
+    border: 1px solid #1e5f97;
+    border-radius: 3px;
+    color: #fff !important;
+    text-decoration: none;
+}
+
+.paypalac-upgrade-button:focus,
+.paypalac-upgrade-button:hover {
+    background-color: #1e5f97;
+    border-color: #184e7d;
+    color: #fff !important;
+}

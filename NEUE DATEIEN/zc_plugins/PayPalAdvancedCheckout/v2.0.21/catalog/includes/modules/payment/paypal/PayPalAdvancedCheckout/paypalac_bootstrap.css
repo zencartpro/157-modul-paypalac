@@ -1,0 +1,51 @@
+.ppr-choice-label {
+    font-weight: bold;
+}
+/* SDK probe only — never show as checkout payment-method text (OPRC / OPC / default). */
+.paypalac-ppr-choice-sentinel {
+    position: absolute !important;
+    width: 1px !important;
+    height: 1px !important;
+    padding: 0 !important;
+    margin: -1px !important;
+    overflow: hidden !important;
+    clip: rect(0, 0, 0, 0) !important;
+    clip-path: inset(50%) !important;
+    white-space: nowrap !important;
+    border: 0 !important;
+    pointer-events: none !important;
+}
+.ppr-button-choice {
+    height: 4rem;
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+}
+.ppr-button-choice input[type="radio"] {
+    opacity: 1;
+    position: static;
+    z-index: auto;
+    margin-right: .5rem;
+    vertical-align: middle;
+}
+.ppr-button-choice label {
+    margin: 0;
+    padding: 0.375rem 0.75rem;
+    min-height: 2.5rem;
+    border: 1px solid #ced4da;
+    border-radius: 0.25rem;
+    font-weight: bold;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    text-align: center;
+}
+#ppr-choice-paypal+br {
+    display: none;
+}
+@media (max-width: 800px) {
+    .ppr-button-choice {
+        flex-direction: column;
+    }
+}
