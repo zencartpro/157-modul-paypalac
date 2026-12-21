@@ -7,7 +7,7 @@
  * @copyright Copyright 2026 PayPal Advanced Checkout contributors
  * @copyright Copyright 2003-2026 Zen Cart Development Team 
  * @license https://www.zen-cart-pro.at/license/3_0.txt GNU General Public License V3.0
- * @version $Id: PayPalPlanProvisioner.php 2026-12-20 17:15:14Z webchills $
+ * @version $Id: PayPalPlanProvisioner.php 2026-12-21 17:15:14Z webchills $
  */
 /**
  * On-demand PayPal Catalog Product + Billing Plan provisioner.
@@ -161,7 +161,7 @@ class PayPalPlanProvisioner
                 UNIQUE KEY idx_config_hash (config_hash),
                 KEY idx_products_id (products_id),
                 KEY idx_plan_id (plan_id)
-            ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci"
+            ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4"
         );
     }
 

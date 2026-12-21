@@ -7,7 +7,7 @@
  * @copyright Copyright 2026 PayPal Advanced Checkout contributors
  * @copyright Copyright 2003-2026 Zen Cart Development Team 
  * @license https://www.zen-cart-pro.at/license/3_0.txt GNU General Public License V3.0
- * @version $Id: paypalac_googlepay.php 2026-12-21 10:05:14Z webchills $
+ * @version $Id: paypalac_googlepay.php 2026-12-21 17:50:14Z webchills $
  */
 /**
  * Load the support class' auto-loader and common class.
@@ -1091,7 +1091,7 @@ class paypalac_googlepay extends base
                 ('Enable PayPal Google Pay?', 'MODULE_PAYMENT_PAYPALAC_GOOGLEPAY_STATUS', 'False', 'Do you want to enable PayPal Google Pay payments?', 6, 0, 'zen_cfg_select_option([''True'', ''False'', ''Retired''], ', NULL, now()),
                 ('Sort order of display.', 'MODULE_PAYMENT_PAYPALAC_GOOGLEPAY_SORT_ORDER', '3', 'Sort order of display. Lowest is displayed first.', 6, 0, NULL, NULL, now()),
                 ('Payment Zone', 'MODULE_PAYMENT_PAYPALAC_GOOGLEPAY_ZONE', '0', 'If a zone is selected, only enable this payment method for that zone.', 6, 0, 'zen_cfg_pull_down_zone_classes(', 'zen_get_zone_class_title', now()),
-                ('Google Pay Merchant ID (deprecated)', 'MODULE_PAYMENT_PAYPALAC_GOOGLEPAY_MERCHANT_ID', '', 'DEPRECATED: This setting is no longer used. As of 2025, PayPal SDK no longer accepts the google-pay-merchant-id parameter. Leave blank.', 6, 0, NULL, NULL, now())" 
+                ('Google Pay Merchant ID', 'MODULE_PAYMENT_PAYPALAC_GOOGLEPAY_MERCHANT_ID', '', 'Optional Google Merchant ID from Google Pay Console. Required to display Google Pay buttons on cart/product pages when the user is not logged in (to capture email address). When user is logged in, the PayPal SDK is used instead. Leave blank to only show Google Pay in checkout.', 6, 0, NULL, NULL, now())" 
         );
         
         $db->Execute(        
@@ -1103,7 +1103,7 @@ class paypalac_googlepay extends base
                ('Sortierreihenfolge', 'MODULE_PAYMENT_PAYPALAC_GOOGLEPAY_SORT_ORDER', 'Anzeigereihenfolge für PayPal Advanced Checkout Google Pay bei der Auswahl der Zahlungsarten. Der niedrigste Wert wird zuerst angezeigt.<br>', 43, NOW(), NOW()),
                ('Google Pay Button im Warenkorb aktivieren?', 'MODULE_PAYMENT_PAYPALAC_GOOGLEPAY_SHOPPING_CART', 'Wollen Sie auf der Warenkorbseite einen Google Pay Button anzeigen?<br>', 43, NOW(), NOW()),
                ('Google Pay Button auf Artikeldetailseite aktivieren?', 'MODULE_PAYMENT_PAYPALAC_GOOGLEPAY_PRODUCT_PAGE', 'Wollen Sie auf der Artikeldetailseite einen Google Pay Button anzeigen?<br>', 43, NOW(), NOW()),
-               ('Google Pay Merchant ID (irrelevant)', 'MODULE_PAYMENT_PAYPALAC_GOOGLEPAY_MERCHANT_ID', 'Diese Einstellung wird von PayPal NICHT mehr unterstützt. Daher leer lassen!<br>', 43, NOW(), NOW()),
+               ('Google Pay Merchant ID', 'MODULE_PAYMENT_PAYPALAC_GOOGLEPAY_MERCHANT_ID', 'Optionale Google Merchant-ID aus der Google Pay-Konsole. Erforderlich, um Google Pay-Schaltflächen auf Warenkorb- und Produktseiten anzuzeigen, wenn der Nutzer nicht angemeldet ist (zur Erfassung der E-Mail-Adresse). Ist der Nutzer angemeldet, wird stattdessen das PayPal-SDK verwendet. Lassen Sie das Feld leer, wenn Google Pay nur an der Kasse angezeigt werden soll.<br>', 43, NOW(), NOW()),
                ('Google Pay Umgebung', 'MODULE_PAYMENT_PAYPALAC_GOOGLEPAY_ENVIRONMENT', 'Richten Sie die Google Pay-Umgebung für die Händlerüberprüfung ein. Verwenden Sie „TEST“ für die Ersteinrichtung und Screenshots und wechseln Sie nach der Genehmigung durch Google Pay zu „PRODUCTION“. Diese Einstellung ist unabhängig vom PayPal-Sandbox-/Live-Modus.<br>', 43, NOW(), NOW()),
                ('Google Pay Wallet für Gäste?', 'MODULE_PAYMENT_PAYPALAC_GOOGLEPAY_ENABLE_GUEST_WALLET', 'Sollen die Google Pay-Wallet-Schaltflächen auf Warenkorb- und Produktseiten für Gastnutzer (nicht angemeldete Nutzer) aktiviert werden? Bei der Einstellung „False“ werden die Schaltflächen nur für angemeldete Nutzer angezeigt. Hinweis: Für Gast-Wallet-Schaltflächen sind eine Google Pay-Händlerverifizierung und eine gültige Händler-ID erforderlich.<br>', 43, NOW(), NOW()),
                ('auf Zone einschränken', 'MODULE_PAYMENT_PAYPALAC_GOOGLEPAY_ZONE', 'Falls Sie hier eine Zone angeben, ist PayPal Advanced Checkout Apple Pay nur für Kunden mit Rechnungsadresse in dieser Zone möglich.<br>empfohlene Voreinstellung:<br> Nicht einschränken und auf --kein-- lassen<br>', 43, NOW(), NOW())

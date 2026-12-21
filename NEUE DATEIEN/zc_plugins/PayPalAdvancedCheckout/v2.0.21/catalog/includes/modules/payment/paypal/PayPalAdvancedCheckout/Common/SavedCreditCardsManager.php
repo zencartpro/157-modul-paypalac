@@ -7,7 +7,7 @@
  * @copyright Copyright 2026 PayPal Advanced Checkout contributors
  * @copyright Copyright 2003-2026 Zen Cart Development Team 
  * @license https://www.zen-cart-pro.at/license/3_0.txt GNU General Public License V3.0
- * @version $Id: SavedCreditCardsManager.php 2026-12-20 17:15:14Z webchills $
+ * @version $Id: SavedCreditCardsManager.php 2026-12-21 17:36:14Z webchills $
  */
 /**
  * SavedCreditCardsManager.php provides schema management for legacy saved credit cards tables.
@@ -90,7 +90,7 @@ class SavedCreditCardsManager
                 PRIMARY KEY (saved_credit_card_id),
                 KEY idx_customer (customers_id),
                 KEY idx_vault_id (vault_id)
-            ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci"
+            ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4"
         );
 
         self::ensureSavedCreditCardsColumns();
@@ -194,7 +194,7 @@ class SavedCreditCardsManager
                 KEY idx_orders (orders_id),
                 KEY idx_status (status),
                 KEY idx_profile_id (profile_id)
-            ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci"
+            ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4"
         );
 
         self::ensureLegacyColumns();
@@ -220,7 +220,7 @@ class SavedCreditCardsManager
                 PRIMARY KEY (id),
                 KEY idx_customer (customers_id),
                 KEY idx_expiration (expiration_date)
-            ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci"
+            ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4"
         );
 
         self::migrateLegacySubscriptionCancellations();
