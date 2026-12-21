@@ -7,7 +7,7 @@
  * @copyright Copyright 2026 PayPal Advanced Checkout contributors
  * @copyright Copyright 2003-2026 Zen Cart Development Team 
  * @license https://www.zen-cart-pro.at/license/3_0.txt GNU General Public License V3.0
- * @version $Id: paypalac.php 2026-12-20 15:05:14Z webchills $
+ * @version $Id: paypalac.php 2026-12-21 08:50:14Z webchills $
  */
 /**
  * Load the support class' auto-loader.
@@ -3504,7 +3504,7 @@ class paypalac extends base
 
                 ('Cron Report Notification Email', 'MODULE_PAYMENT_PAYPALAC_CRON_REPORT_EMAIL', '', 'Optional email address used for PayPal Advanced Checkout cron summary reports. Leave blank to use store defaults.', 6, 0, NULL, NULL, now()),
 		
-		('Subscription Renewal Reminder Days', 'MODULE_PAYMENT_PAYPALAC_RECURRING_RENEWAL_REMINDER', '0', 'Number of days before subscription expiration to send a renewal reminder. Use 0 to disable renewal reminders.', 6, 0, NULL, NULL, now()),
+		            ('Subscription Renewal Reminder Days', 'MODULE_PAYMENT_PAYPALAC_RECURRING_RENEWAL_REMINDER', '0', 'Number of days before subscription expiration to send a renewal reminder. Use 0 to disable renewal reminders.', 6, 0, NULL, NULL, now()),
 
                 ('Subscription Payment Reminder Days', 'MODULE_PAYMENT_PAYPALAC_RECURRING_PAYMENT_REMINDER', '0', 'Number of days before the next subscription payment to send a payment reminder. Use 0 to disable payment reminders.', 6, 0, NULL, NULL, now()),
 
@@ -3544,6 +3544,10 @@ class paypalac extends base
                ('Bestellstatus - erstattete Zahlung', 'MODULE_PAYMENT_PAYPALAC_REFUNDED_STATUS_ID', 'Setzt den Status von <em><b>vollständig</b> rückerstatteten</em> Bestellungen auf diesen Status.<br>Empfohlen: <b>Storniert[5]</b><br>', 43, NOW(), NOW()),
                ('Bestellstatus - stornierte Zahlung', 'MODULE_PAYMENT_PAYPALAC_VOIDED_STATUS_ID', 'Setzt den Status von <em>Stornierten</em> Bestellungen auf diesen Status.<br>Empfohlen: <b>Storniert[5]</b><br>', 43, NOW(), NOW()),
                ('Bestellstatus - Zahlung in Prüfung', 'MODULE_PAYMENT_PAYPALAC_HELD_STATUS_ID', 'Setzt den Status von Bestellungen, die zur Prüfung vorgemerkt sind, auf diesen Status: <b>Wartet[1]</b><br>', 43, NOW(), NOW()),
+               ('Frist für die Erinnerung an die Abonnementverlängerung', 'MODULE_PAYMENT_PAYPALAC_RECURRING_RENEWAL_REMINDER', 'Anzahl der Tage vor Ablauf des Abonnements, an denen eine Verlängerungserinnerung versendet werden soll. Geben Sie 0 ein, um Verlängerungserinnerungen zu deaktivieren.<br>', 43, NOW(), NOW()),
+               ('Frist für die Erinnerung an die Zahlung von Abonnementgebühren', 'MODULE_PAYMENT_PAYPALAC_RECURRING_PAYMENT_REMINDER', 'Anzahl der Tage vor der nächsten Abonnementzahlung, nach deren Ablauf eine Zahlungserinnerung versendet wird. Geben Sie 0 ein, um Zahlungserinnerungen zu deaktivieren.<br>', 43, NOW(), NOW()),
+               ('PayPal Partner Attribution ID', 'MODULE_PAYMENT_PAYPALAC_PARTNER_ATTRIBUTION_ID', 'Optionale PayPal-Partner-Zuordnungskennung, die von Ihrem PayPal-Integrationspartner bereitgestellt wird. Bei einer direkten Händlerintegration bitte leer lassen.<br>', 43, NOW(), NOW()),
+               ('3D Secure bei gespeicherten Kreditkarten?', 'MODULE_PAYMENT_PAYPALAC_VAULT_CHECKOUT_SCA', '<var>true</var>: Bei Zahlungen mit einer gespeicherten Karte (Vault), bei denen der Kunde anwesend ist, kann 3D Secure ausgelöst werden, wenn die Regeln der Bank bzw. die SCA-Vorschriften dies erfordern (oder immer, wenn <em>„3D Secure bei jeder Transaktion auslösen“</em> ebenfalls aktiviert ist).<br><var>false</var>: Bei Zahlungen mit einer im Vault gespeicherten Karte wird der 3DS-Authentifizierungsprozess übersprungen (wie bei früheren Plugin-Versionen). <br><br>Bei Abonnements und vom Händler initiierten wiederkehrenden Zahlungen wird 3DS niemals ausgelöst. Bestellungen, die von einem angemeldeten Administrator im Namen eines Kunden aufgegeben werden (EMP-Anmeldung), überspringen ebenfalls den 3DS-Prozess beim „Vault“-Checkout.<br><br><b>Standard</b>: <var>true</var><br>', 43, NOW(), NOW()),
                ('Debug Modus', 'MODULE_PAYMENT_PAYPALAC_DEBUGGING', 'Möchten Sie den Debug-Modus aktivieren?<br><br>Off = kein Logfile<br>Alerts Only = Logfile bei Transaktionsfehlern<br>Log File = Detaillierte Logfiles für alle Transaktionen<br>Log and Email = Ein vollständiges detailliertes Protokoll der fehlgeschlagenen Transaktionen wird dem Shopinhaber per E-Mail zugesandt.<br><br>Zur Fehleranalye ist die Einstellung Log File sinnvoll. Log and Email führt zu extrem vielen Emails.<br>', 43, NOW(), NOW())
      ");
 

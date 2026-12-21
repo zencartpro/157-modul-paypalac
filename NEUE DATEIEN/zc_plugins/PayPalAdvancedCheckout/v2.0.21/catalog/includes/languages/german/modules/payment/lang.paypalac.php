@@ -64,7 +64,7 @@ $define = [
     // Used by the payment module's javascript_validation method.
     //
     'MODULE_PAYMENT_PAYPALAC_TEXT_JS_CC_OWNER' => '* Der Name des Karteninhabers muss mindestens ' . CC_OWNER_MIN_LENGTH . ' Zeichen haben.\n',
-    'MODULE_PAYMENT_PAYPALAC_TEXT_JS_CC_NUMBER' => '* TDie Kreditkartennummer muss mindestens ' . CC_NUMBER_MIN_LENGTH . ' Zeichen haben.\n',
+    'MODULE_PAYMENT_PAYPALAC_TEXT_JS_CC_NUMBER' => '* Die Kreditkartennummer muss mindestens ' . CC_NUMBER_MIN_LENGTH . ' Zeichen haben.\n',
     'MODULE_PAYMENT_PAYPALAC_TEXT_JS_CC_CVV' => '* Die 3 oder 4 stellige CVV Nummer auf der Rückseite der Karte muss eingegeben werden (bei American Express auf der Vorderseite).\n',
 
     // -----
@@ -74,32 +74,32 @@ $define = [
     'MODULE_PAYMENT_PAYPALAC_CC_TYPE' => 'Kreditkartentyp:',
     'MODULE_PAYMENT_PAYPALAC_CC_NUMBER' => 'Kreditkartennummer:',
     
-'MODULE_PAYMENT_PAYPALAC_CC_EXPIRES' => 'Ablaufdatum der Kreditkarte:',
+    'MODULE_PAYMENT_PAYPALAC_CC_EXPIRES' => 'Ablaufdatum der Kreditkarte:',
     'MODULE_PAYMENT_PAYPALAC_CC_CVV' => 'CVV-Nummer:',
     
-'MODULE_PAYMENT_PAYPALAC_SAVED_CARDS' => 'Gespeicherte Karten:',
+    'MODULE_PAYMENT_PAYPALAC_SAVED_CARDS' => 'Gespeicherte Karten:',
     'MODULE_PAYMENT_PAYPALAC_SAVED_CARD_LABEL' => '%1$s, endend auf %2$s (gültig bis %3$s)',
     
-'MODULE_PAYMENT_PAYPALAC_SAVED_CARD_NEW' => 'Andere Karte verwenden',
+    'MODULE_PAYMENT_PAYPALAC_SAVED_CARD_NEW' => 'Andere Karte verwenden',
     'MODULE_PAYMENT_PAYPALAC_SAVED_CARD_EXPIRY_UNKNOWN' => 'unbekannt',
     
-'MODULE_PAYMENT_PAYPALAC_SAVED_CARD_GENERIC' => 'Karte',
+    'MODULE_PAYMENT_PAYPALAC_SAVED_CARD_GENERIC' => 'Karte',
     'MODULE_PAYMENT_PAYPALAC_SAVE_CARD_PROMPT' => 'Diese Karte für zukünftige Bestellungen speichern?',
     
-'MODULE_PAYMENT_PAYPALAC_TEXT_SAVED_CARD_INVALID' => 'Die von Ihnen ausgewählte gespeicherte Karte ist nicht mehr verfügbar. Bitte wählen Sie eine andere Zahlungsmethode.',
+    'MODULE_PAYMENT_PAYPALAC_TEXT_SAVED_CARD_INVALID' => 'Die von Ihnen ausgewählte gespeicherte Karte ist nicht mehr verfügbar. Bitte wählen Sie eine andere Zahlungsmethode.',
     'MODULE_PAYMENT_PAYPALAC_TEXT_SAVED_CARD_NOT_FOUND' => 'Die ausgewählte Karte ist nicht mehr verfügbar. Bitte wählen Sie eine andere Karte aus oder geben Sie eine neue ein.',
     'MODULE_PAYMENT_PAYPALAC_TEXT_CVV_LENGTH' => 'Die <em>CVV-Nummer</em> Ihrer %1$s-Karte, die auf <var>%2$s</var> endet, muss %3$u Ziffern lang sein.', //- %1$s ist der Kartentyp, %2$s ist die letzte Ziffer, %3$u ist die Länge der CVV-Nummer
     
-'MODULE_PAYMENT_PAYPALAC_TEXT_BAD_CARD' => 'Wir entschuldigen uns für die Unannehmlichkeiten, aber der von Ihnen eingegebene Kreditkartentyp wird von uns nicht akzeptiert. Bitte verwenden Sie eine andere Kreditkarte.',
+    'MODULE_PAYMENT_PAYPALAC_TEXT_BAD_CARD' => 'Wir entschuldigen uns für die Unannehmlichkeiten, aber der von Ihnen eingegebene Kreditkartentyp wird von uns nicht akzeptiert. Bitte verwenden Sie eine andere Kreditkarte.',
 
     'MODULE_PAYMENT_PAYPALAC_TEXT_CC_ERROR' => 'Beim Versuch, Ihre Kreditkarte zu verarbeiten, ist ein Fehler aufgetreten.',
     'MODULE_PAYMENT_PAYPALAC_TEXT_CARD_DECLINED' => 'Die Karte, die mit <var>%s</var> endet, wurde abgelehnt.', //- %s sind die letzten 4 Ziffern der Kartennummer.
     'MODULE_PAYMENT_PAYPALAC_TEXT_CARD_RISK_DECLINED' => 'Unser Zahlungsdienstleister konnte die Karte, die mit <var>%s</var> endet, nicht genehmigen. Ein erneuter Versuch mit dieser Karte ist derzeit nicht möglich. Bitte verwenden Sie eine andere Karte oder Zahlungsmethode oder kontaktieren Sie uns, um Ihre Bestellung abzuschließen.', //- Ablehnung aufgrund von PayPal-Risikokriterien (9500); %s sind die letzten 4 Ziffern der Kartennummer.
     'MODULE_PAYMENT_PAYPALAC_TEXT_DECLINED_REASON_UNKNOWN' => 'Wenn diese Meldung weiterhin angezeigt wird, kontaktieren Sie uns bitte und geben Sie den Grundcode \'%s\' an.', //- %s ist ['processor_response']['response_code']
     
-'MODULE_PAYMENT_PAYPALAC_TEXT_TRY_AGAIN' => 'Bitte versuchen Sie es erneut, wählen Sie eine alternative Zahlungsmethode oder kontaktieren Sie uns, um Unterstützung zu erhalten.',
+    'MODULE_PAYMENT_PAYPALAC_TEXT_TRY_AGAIN' => 'Bitte versuchen Sie es erneut, wählen Sie eine alternative Zahlungsmethode oder kontaktieren Sie uns, um Unterstützung zu erhalten.',
 
-'MODULE_PAYMENT_PAYPALAC_CARD_PROCESSING' => 'Mit der Zahlung per Karte erklären Sie sich damit einverstanden, dass Ihre Daten von PayPal gemäß den unter PayPal.com verfügbaren %s verarbeitet werden.', //- %s wird mit einem Link ausgefüllt
+    'MODULE_PAYMENT_PAYPALAC_CARD_PROCESSING' => 'Mit der Zahlung per Karte erklären Sie sich damit einverstanden, dass Ihre Daten von PayPal gemäß den unter PayPal.com verfügbaren %s verarbeitet werden.', //- %s wird mit einem Link ausgefüllt
     'MODULE_PAYMENT_PAYPALAC_PAYPAL_PRIVACY_STMT' => 'PayPal-Datenschutzerklärung',
     'MODULE_PAYMENT_PAYPALAC_PAYPAL_PRIVACY_LINK' => 'https://www.paypal.com/de/legalhub/privacy-full',
 
@@ -108,19 +108,19 @@ $define = [
     //
     'MODULE_PAYMENT_PAYPALAC_ALERT_SUBJECT' => 'WARNUNG: PayPal Advanced Checkout (%s)', //- %s ist eine zusätzliche Fehlerbeschreibung, siehe unten
     
-'MODULE_PAYMENT_PAYPALAC_ALERT_SUBJECT_CONFIGURATION' => 'Konfiguration',
+    'MODULE_PAYMENT_PAYPALAC_ALERT_SUBJECT_CONFIGURATION' => 'Konfiguration',
     'MODULE_PAYMENT_PAYPALAC_ALERT_SUBJECT_ORDER_ATTN' => 'Bestellung erfordert Aufmerksamkeit',
     
-'MODULE_PAYMENT_PAYPALAC_ALERT_SUBJECT_UNKNOWN_DENIAL' => 'Unbekannter Ablehnungsgrund',
+    'MODULE_PAYMENT_PAYPALAC_ALERT_SUBJECT_UNKNOWN_DENIAL' => 'Unbekannter Ablehnungsgrund',
     'MODULE_PAYMENT_PAYPALAC_ALERT_SUBJECT_LOST_STOLEN_CARD' => 'Verlorene/gestohlene/betrügerische Karte',
     
-'MODULE_PAYMENT_PAYPALAC_ALERT_SUBJECT_TOTAL_MISMATCH' => 'Berechnungsabweichung',
+    'MODULE_PAYMENT_PAYPALAC_ALERT_SUBJECT_TOTAL_MISMATCH' => 'Berechnungsabweichung',
     'MODULE_PAYMENT_PAYPALAC_ALERT_SUBJECT_CONFIRMATION_ERROR' => 'Zahlungsart bestätigen',
     'MODULE_PAYMENT_PAYPALAC_ALERT_ORDER_CREATION' => 'Der Status der Bestellung Nr. %1$u wurde aufgrund eines PayPal-Antwortstatus von \'%2$s\' zwangsweise auf &quot;Ausstehend&quot; gesetzt.',
     'MODULE_PAYMENT_PAYPALAC_ALERT_MISSING_OBSERVER' => 'Der Observer des Zahlungsmoduls (auto.paypaladvcheckout.php) wurde nicht geladen; bitte überprüfen Sie Ihre Installation.',
     'MODULE_PAYMENT_PAYPALAC_ALERT_MISSING_ROOT_FILES' => 'Die erforderlichen PayPal Advanced Checkout-Dateien im Katalog-Stammverzeichnis konnten nicht geschrieben werden (%s). Überprüfen Sie die Verzeichnisberechtigungen für das Dokumentenstammverzeichnis des Shops.',
     
-'MODULE_PAYMENT_PAYPALAC_ALERT_MISSING_NOTIFICATIONS' => 'Die erforderlichen Benachrichtigungen in der Klasse \'order_total.php\' wurden nicht angewendet; das Zahlungsmodul kann keine Bestellungen aufgeben.',
+    'MODULE_PAYMENT_PAYPALAC_ALERT_MISSING_NOTIFICATIONS' => 'Die erforderlichen Benachrichtigungen in der Klasse \'order_total.php\' wurden nicht angewendet; das Zahlungsmodul kann keine Bestellungen aufgeben.',
     'MODULE_PAYMENT_PAYPALAC_ALERT_ORDER_CREATE' => 'Beim Erstellen oder Fortsetzen einer Bestellung im Checkout wurde ein Fehler von PayPal zurückgegeben. Aus Höflichkeit wurde Ihrem Kunden lediglich der Fehler-„Code“ angezeigt. Die Details des Fehlers finden Sie unten.' . "\n\n",
     'MODULE_PAYMENT_PAYPALAC_ALERT_TOTAL_MISMATCH' => 'Es wurde eine Diskrepanz zwischen dem Gesamtwert einer Bestellung und ihrer Aufschlüsselung festgestellt. Die Bestellung wird ohne Artikel und Kostenaufschlüsselung an PayPal übermittelt:',
     'MODULE_PAYMENT_PAYPALAC_ALERT_CONFIRMATION_ERROR' => 'Beim Versuch, die Zahlungsauswahl eines Kunden aus dessen PayPal-Guthaben zu bestätigen, wurde eine nicht verarbeitbare Rückmeldung von PayPal empfangen.',
@@ -148,7 +148,7 @@ $define = [
     // $5%u: $_SESSION['customer_id']
     //
     
-'MODULE_PAYMENT_PAYPALAC_ALERT_LOST_STOLEN_CARD' =>
+    'MODULE_PAYMENT_PAYPALAC_ALERT_LOST_STOLEN_CARD' =>
         'PayPal hat eine Kreditkartenzahlung mit einer %1$s-Karte von der IP-Adresse %2$s abgelehnt.' . "\n\n" .
         'Dies ist eine Antwort des PayPal-Zahlungsabwicklers (keine Betrugserkennung durch das Modul). Die Zahlung wurde von %3$s %4$s (Kunden-ID %5$u) versucht. Es folgen die formatierten Kartendaten:' . "\n\n",
     'MODULE_PAYMENT_PAYPALAC_CARD_LOST' => 'verloren oder gestohlen',
@@ -171,10 +171,10 @@ $define = [
     //
     'MODULE_PAYMENT_PAYPALAC_BUTTON_ALTTEXT' => 'Click here to pay with your PayPal Wallet',
     'MODULE_PAYMENT_PAYPALAC_BUTTON_COLOR' => 'YELLOW',   //- One of WHITE, YELLOW, GREY or BLUE; defaults to YELLOW.
-        'MODULE_PAYMENT_PAYPALAC_BUTTON_IMG_YELLOW' => 'https://www.paypalobjects.com/digitalassets/c/website/marketing/apac/C2/logos-buttons/optimize/44_Yellow_PayPal_Pill_Button.png',
-        'MODULE_PAYMENT_PAYPALAC_BUTTON_IMG_GREY' => 'https://www.paypalobjects.com/digitalassets/c/website/marketing/apac/C2/logos-buttons/optimize/44_Grey_PayPal_Pill_Button.png',
-        'MODULE_PAYMENT_PAYPALAC_BUTTON_IMG_BLUE' => 'https://www.paypalobjects.com/digitalassets/c/website/marketing/apac/C2/logos-buttons/optimize/44_Blue_PayPal_Pill_Button.png',
-        'MODULE_PAYMENT_PAYPALAC_BUTTON_IMG_WHITE' => 'https://www.paypalobjects.com/webstatic/mktg/Logo/pp-logo-150px.png',
+    'MODULE_PAYMENT_PAYPALAC_BUTTON_IMG_YELLOW' => 'https://www.paypalobjects.com/digitalassets/c/website/marketing/apac/C2/logos-buttons/optimize/44_Yellow_PayPal_Pill_Button.png',
+    'MODULE_PAYMENT_PAYPALAC_BUTTON_IMG_GREY' => 'https://www.paypalobjects.com/digitalassets/c/website/marketing/apac/C2/logos-buttons/optimize/44_Grey_PayPal_Pill_Button.png',
+    'MODULE_PAYMENT_PAYPALAC_BUTTON_IMG_BLUE' => 'https://www.paypalobjects.com/digitalassets/c/website/marketing/apac/C2/logos-buttons/optimize/44_Blue_PayPal_Pill_Button.png',
+    'MODULE_PAYMENT_PAYPALAC_BUTTON_IMG_WHITE' => 'https://www.paypalobjects.com/webstatic/mktg/Logo/pp-logo-150px.png',
 
     'MODULE_PAYMENT_PAYPALAC_CHOOSE_PAYPAL' => 'PayPal Wallet:',
     'MODULE_PAYMENT_PALPALR_CHOOSE_CARD' => 'Kreditkarte:',
@@ -185,7 +185,7 @@ $define = [
     //
     'MODULE_PAYMENT_PAYPALAC_TEXT_GETDETAILS_ERROR' => 'Beim Abrufen der PayPal-Transaktionsdetails ist ein Problem aufgetreten.',
     
-'MODULE_PAYMENT_PAYPALAC_NO_RECORDS' => 'In der Datenbank wurden keine \'%1$s\'-Datensätze für die Bestellung Nr. %2$u gefunden.',
+    'MODULE_PAYMENT_PAYPALAC_NO_RECORDS' => 'In der Datenbank wurden keine \'%1$s\'-Datensätze für die Bestellung Nr. %2$u gefunden.',
     'MODULE_PAYMENT_PAYPALAC_EXTERNAL_ADDITION' => 'PayPal-Transaktionen wurden außerhalb der Verarbeitung durch das Zahlungsmodul hinzugefügt. Bitte überprüfen Sie, ob der Status der Bestellung korrekt ist!',
 
     // -----
@@ -194,100 +194,100 @@ $define = [
     //
     'MODULE_PAYMENT_PAYPALAC_NO_RECORDS_FOUND' => 'Für diese Bestellung sind keine PayPal-Transaktionen in der Datenbank gespeichert.',
     
-'MODULE_PAYMENT_PAYPALAC_TXN_TABLE_CAPTION' => 'PayPal-Transaktionen',
+    'MODULE_PAYMENT_PAYPALAC_TXN_TABLE_CAPTION' => 'PayPal-Transaktionen',
     'MODULE_PAYMENT_PAYPALAC_PAYMENTS_TABLE_CAPTION' => 'Abgeschlossene Zahlungen',
     'MODULE_PAYMENT_PAYPALAC_PAYMENTS_TABLE_NOTE' => 'Hinweis: Gebühren für Rückerstattungen werden von PayPal zurückerstattet!',
     'MODULE_PAYMENT_PAYPALAC_PAYMENTS_NONE' => 'Derzeit keine abgewickelten Zahlungen.',
     'MODULE_PAYMENT_PAYPALAC_PAYMENTS_TOTAL' => 'Abgewickelte Summen:',
     
-'MODULE_PAYMENT_PAYPALAC_NAME_EMAIL_ID' => 'Name des Zahlers / E-Mail / Zahler-ID',
+    'MODULE_PAYMENT_PAYPALAC_NAME_EMAIL_ID' => 'Name des Zahlers / E-Mail / Zahler-ID',
     'MODULE_PAYMENT_PAYPALAC_PAYER_ID' => 'Zahler-ID:',
     'MODULE_PAYMENT_PAYPALAC_PAYER_STATUS' => 'Zahlerstatus:',
     
-'MODULE_PAYMENT_PAYPALAC_PAYMENT_TYPE' => 'Zahlungsart:',
+    'MODULE_PAYMENT_PAYPALAC_PAYMENT_TYPE' => 'Zahlungsart:',
     'MODULE_PAYMENT_PAYPALAC_PAYMENT_STATUS' => 'Zahlungsstatus:',
     'MODULE_PAYMENT_PAYPALAC_PENDING_REASON' => 'Grund für die Ausstehung:',
     
-'MODULE_PAYMENT_PAYPALAC_INVOICE' => 'Rechnung:',
+    'MODULE_PAYMENT_PAYPALAC_INVOICE' => 'Rechnung:',
     'MODULE_PAYMENT_PAYPALAC_PAYMENT_DATE' => 'Zahlungsdatum:',
     'MODULE_PAYMENT_PAYPALAC_GROSS_AMOUNT' => 'Bruttobetrag:',
     
-'MODULE_PAYMENT_PAYPALAC_PAYMENT_FEE' => 'Zahlungsgebühr:',
+    'MODULE_PAYMENT_PAYPALAC_PAYMENT_FEE' => 'Zahlungsgebühr:',
     'MODULE_PAYMENT_PAYPALAC_SETTLE_AMOUNT' => 'Beglichener Betrag:',
     'MODULE_PAYMENT_PAYPALAC_EXCHANGE_RATE' => 'Wechselkurs:',
     
-'MODULE_PAYMENT_PAYPALAC_TXN_TYPE' => 'Transaktionsart:',
+    'MODULE_PAYMENT_PAYPALAC_TXN_TYPE' => 'Transaktionsart:',
     'MODULE_PAYMENT_PAYPALAC_TXN_ID' => 'Transaktions-ID:',
     
-'MODULE_PAYMENT_PAYPALAC_TXN_PARENT_TXN_ID' => 'Übergeordnete Transaktions-ID / Transaktions-ID:',
+    'MODULE_PAYMENT_PAYPALAC_TXN_PARENT_TXN_ID' => 'Übergeordnete Transaktions-ID / Transaktions-ID:',
     'MODULE_PAYMENT_PAYPALAC_TXN_PAYPAL_ORDER_ID' => 'PayPal-Bestell-ID:',
     
-'MODULE_PAYMENT_PAYPALAC_TXN_PAYMENT_ID' => 'Zahlungs-Transaktions-ID:',
+    'MODULE_PAYMENT_PAYPALAC_TXN_PAYMENT_ID' => 'Zahlungs-Transaktions-ID:',
     'MODULE_PAYMENT_PAYPALAC_ACTION' => 'Aktion',
     'MODULE_PAYMENT_PAYPALAC_ACTION_DETAILS' => 'Details',
     
-'MODULE_PAYMENT_PAYPALAC_ACTION_REAUTH' => 'Erneut autorisieren',
+    'MODULE_PAYMENT_PAYPALAC_ACTION_REAUTH' => 'Erneut autorisieren',
     'MODULE_PAYMENT_PAYPALAC_ACTION_VOID' => 'Stornieren',
     'MODULE_PAYMENT_PAYPALAC_ACTION_CAPTURE' => 'Verbuchen',
     
-'MODULE_PAYMENT_PAYPALAC_ACTION_REFUND' => 'Rückerstattung',
+    'MODULE_PAYMENT_PAYPALAC_ACTION_REFUND' => 'Rückerstattung',
     'MODULE_PAYMENT_PAYPALAC_TXN_STATUS' => 'Transaktionsstatus',
     
-'MODULE_PAYMENT_PAYPALAC_CONFIRM' => 'Bestätigen',
+    'MODULE_PAYMENT_PAYPALAC_CONFIRM' => 'Bestätigen',
     'MODULE_PAYMENT_PAYPALAC_DAYSTOSETTLE' => 'Tage bis zur Abrechnung:',
     
-'MODULE_PAYMENT_PAYPALAC_AMOUNT' => 'Betrag:',
+    'MODULE_PAYMENT_PAYPALAC_AMOUNT' => 'Betrag:',
     'MODULE_PAYMENT_PAYPALAC_CUSTOMER_NOTE' => 'Kundenvermerk:',
     'MODULE_PAYMENT_PAYPALAC_DATE_CREATED' => 'Erstellungsdatum:',
     
-'MODULE_PAYMENT_PAYPALAC_AMOUNT_RANGE' => 'Geben Sie einen Betrag zwischen %1$s 1,00 und %1$s %2$s ein.',
+    'MODULE_PAYMENT_PAYPALAC_AMOUNT_RANGE' => 'Geben Sie einen Betrag zwischen %1$s 1,00 und %1$s %2$s ein.',
     'MODULE_PAYMENT_PAYPALAC_NOTES' => 'Anmerkungen:',
 
     // -----
     // Constants used in the "Details" modal.
     //
     
-'MODULE_PAYMENT_PAYPALAC_DETAILS_TITLE' => 'PayPal-Transaktionsdetails (%s)', //- %s ist eine der beiden folgenden Zeichenfolgen
+    'MODULE_PAYMENT_PAYPALAC_DETAILS_TITLE' => 'PayPal-Transaktionsdetails (%s)', //- %s ist eine der beiden folgenden Zeichenfolgen
     'MODULE_PAYMENT_PAYPALAC_DETAILS_TYPE_PAYPAL' => 'PayPal-Guthaben',
     
-'MODULE_PAYMENT_PAYPALAC_DETAILS_TYPE_CARD' => 'Kreditkarte',
+    'MODULE_PAYMENT_PAYPALAC_DETAILS_TYPE_CARD' => 'Kreditkarte',
     'MODULE_PAYMENT_PAYPALAC_BUYER_INFO' => 'Käuferangaben',
     'MODULE_PAYMENT_PAYPALAC_PAYER_NAME' => 'Name des Zahlers:',
     
-'MODULE_PAYMENT_PAYPALAC_PAYER_EMAIL' => 'E-Mail-Adresse des Zahlers:',
+    'MODULE_PAYMENT_PAYPALAC_PAYER_EMAIL' => 'E-Mail-Adresse des Zahlers:',
     'MODULE_PAYMENT_PAYPALAC_BUSINESS_NAME' => 'Firmenname:',
     'MODULE_PAYMENT_PAYPALAC_ADDRESS_NAME' => 'Name des Empfängers:',
     
-'MODULE_PAYMENT_PAYPALAC_ADDRESS_STREET' => 'Straße:',
+    'MODULE_PAYMENT_PAYPALAC_ADDRESS_STREET' => 'Straße:',
     'MODULE_PAYMENT_PAYPALAC_ADDRESS_CITY' => 'Ort:',
     'MODULE_PAYMENT_PAYPALAC_ADDRESS_STATE' => 'Bundesland:',
     
-'MODULE_PAYMENT_PAYPALAC_ADDRESS_ZIP' => 'Postleitzahl:',
+    'MODULE_PAYMENT_PAYPALAC_ADDRESS_ZIP' => 'Postleitzahl:',
     'MODULE_PAYMENT_PAYPALAC_ADDRESS_COUNTRY' => 'Land:',
     
-'MODULE_PAYMENT_PAYPALAC_SELLER_INFO' => 'Angaben zum Verkäufer',
+    'MODULE_PAYMENT_PAYPALAC_SELLER_INFO' => 'Angaben zum Verkäufer',
     'MODULE_PAYMENT_PAYPALAC_CART_ITEMS' => 'Artikel im Warenkorb:',
     
-'MODULE_PAYMENT_PAYPALAC_MERCHANT_NAME' => 'Name des Verkäufers:',
+    'MODULE_PAYMENT_PAYPALAC_MERCHANT_NAME' => 'Name des Verkäufers:',
     'MODULE_PAYMENT_PAYPALAC_MERCHANT_EMAIL' => 'E-Mail-Adresse des Verkäufers:',
     'MODULE_PAYMENT_PAYPALAC_MERCHANT_ID' => 'Händler-ID:',
     
-'MODULE_PAYMENT_PAYPALAC_SELLER_PROTECTION' => 'Verkäuferschutz:',
+    'MODULE_PAYMENT_PAYPALAC_SELLER_PROTECTION' => 'Verkäuferschutz:',
     'MODULE_PAYMENT_PAYPALAC_PROCESSOR_RESPONSE' => 'Antwort des Zahlungsdienstleisters:',
     
-'MODULE_PAYMENT_PAYPALAC_AVS_CODE' => 'AVS-Code (%s)',
+    'MODULE_PAYMENT_PAYPALAC_AVS_CODE' => 'AVS-Code (%s)',
     'MODULE_PAYMENT_PAYPALAC_RESPONSE_CODE' => 'Antwortcode (%s)',
     
-'MODULE_PAYMENT_PAYPALAC_CVV_CODE' => 'CVV-Code (%s)',
+    'MODULE_PAYMENT_PAYPALAC_CVV_CODE' => 'CVV-Code (%s)',
     'MODULE_PAYMENT_PAYPALAC_AUTH_RESULT' => 'Authentifizierungsergebnis:',
     
-'MODULE_PAYMENT_PAYPALAC_LIABILITY' => 'Haftungsübertragung (%s)',
+    'MODULE_PAYMENT_PAYPALAC_LIABILITY' => 'Haftungsübertragung (%s)',
     'MODULE_PAYMENT_PAYPALAC_AUTH_STATUS' => 'Authentifizierungsstatus (%s)',
     
-'MODULE_PAYMENT_PAYPALAC_ENROLL_STATUS' => 'Registrierungsstatus (%s)',
+    'MODULE_PAYMENT_PAYPALAC_ENROLL_STATUS' => 'Registrierungsstatus (%s)',
     'MODULE_PAYMENT_PAYPALAC_AMOUNT_MISMATCH' => 'Abweichung beim Bestellbetrag: %s', //- %s ist der Basisbetrag der Bestellberechnung bzw. der Währungscode
     
-'MODULE_PAYMENT_PAYPALAC_CALCULATED_AMOUNT' => 'Berechneter Betrag:',
+    'MODULE_PAYMENT_PAYPALAC_CALCULATED_AMOUNT' => 'Berechneter Betrag:',
     'MODULE_PAYMENT_PAYPALAC_INVOICE_NUMBER' => 'Rechnungsnummer:',
 
     // -----
@@ -296,21 +296,21 @@ $define = [
     'MODULE_PAYMENT_PAYPALAC_REFUND_TITLE' => 'Zahlung zurückerstatten',
     'MODULE_PAYMENT_PAYPALAC_REFUND_INSTRUCTIONS' => 'Sie können eine erfasste Zahlung ganz oder teilweise zurückerstatten.',
     
-'MODULE_PAYMENT_PAYPALAC_REFUND_NOTE1' => 'Bei einer <em>vollständigen</em> Rückerstattung wird der verbleibende, noch nicht erstattete Restbetrag der erfassten Zahlung zurückerstattet.',
+    'MODULE_PAYMENT_PAYPALAC_REFUND_NOTE1' => 'Bei einer <em>vollständigen</em> Rückerstattung wird der verbleibende, noch nicht erstattete Restbetrag der erfassten Zahlung zurückerstattet.',
     'MODULE_PAYMENT_PAYPALAC_REFUND_NOTE2' => 'Bei einer <em>teilweisen</em> Rückerstattung wird ein Teil der erfassten Zahlung zurückerstattet.',
     'MODULE_PAYMENT_PAYPALAC_REFUND_NOTE3' => 'Sie können mehrere <em>Teilrückerstattungen</em> vornehmen, bis zur Höhe des verbleibenden, noch nicht erstatteten Betrags.',
     
-'MODULE_PAYMENT_PAYPALAC_REFUND_CAPTURE_ID' => 'Transaktions-ID der Erfassung:',
+    'MODULE_PAYMENT_PAYPALAC_REFUND_CAPTURE_ID' => 'Transaktions-ID der Erfassung:',
     'MODULE_PAYMENT_PAYPALAC_REMAINING_TO_REFUND' => 'Noch zu erstattender Restbetrag:',
     
-'MODULE_PAYMENT_PAYPALAC_REFUND_AMOUNT' => 'Zu erstattender Betrag:',
+    'MODULE_PAYMENT_PAYPALAC_REFUND_AMOUNT' => 'Zu erstattender Betrag:',
     'MODULE_PAYMENT_PAYPALAC_REFUND_FULL' => 'Vollständige Rückerstattung?',
     
-'MODULE_PAYMENT_PAYPALAC_REFUND_DEFAULT_MESSAGE' => 'Vom Shop-Administrator erstattet.',
+    'MODULE_PAYMENT_PAYPALAC_REFUND_DEFAULT_MESSAGE' => 'Vom Shop-Administrator erstattet.',
 
     'MODULE_PAYMENT_PAYPALAC_REFUND_PARAM_ERROR' => 'Beim Versuch, eine Zahlung für diese Bestellung zu erstatten, wurden ungültige Parameter angegeben (CP %u); bitte versuchen Sie es erneut.',
     
-'MODULE_PAYMENT_PAYPALAC_REFUND_ERROR' => 'Bei der Rückerstattung der Transaktion ist ein Problem aufgetreten.',
+    'MODULE_PAYMENT_PAYPALAC_REFUND_ERROR' => 'Bei der Rückerstattung der Transaktion ist ein Problem aufgetreten.',
 
     'MODULE_PAYMENT_PAYPALAC_REFUND_COMPLETE' => 'Eine Rückerstattung in Höhe von %s wurde abgeschlossen.',
 
@@ -321,20 +321,20 @@ $define = [
     'MODULE_PAYMENT_PAYPALAC_REAUTH_INSTRUCTIONS' => 'Um sicherzustellen, dass noch ausreichend Guthaben vorhanden ist, können Sie eine Zahlung nach Ablauf der anfänglichen dreitägigen Autorisierungsfrist erneut autorisieren.',
     'MODULE_PAYMENT_PAYPALAC_REAUTH_NOTE1' => 'Innerhalb der 29-tägigen Autorisierungsfrist können Sie nach Ablauf der dreitägigen Gültigkeitsfrist der zuvor erteilten Autorisierung mehrere erneute Autorisierungen vornehmen.',
     
-'MODULE_PAYMENT_PAYPALAC_REAUTH_NOTE2' => 'Sind seit dem Datum der ursprünglichen Autorisierung 30 Tage vergangen, müssen Sie eine autorisierte Zahlung erstellen, anstatt die ursprüngliche Zahlung erneut zu autorisieren.',
+    'MODULE_PAYMENT_PAYPALAC_REAUTH_NOTE2' => 'Sind seit dem Datum der ursprünglichen Autorisierung 30 Tage vergangen, müssen Sie eine autorisierte Zahlung erstellen, anstatt die ursprüngliche Zahlung erneut zu autorisieren.',
     'MODULE_PAYMENT_PAYPALAC_REAUTH_NOTE3' => 'Eine erneut autorisierte Zahlung hat selbst eine neue Gültigkeitsfrist von drei Tagen.',
     'MODULE_PAYMENT_PAYPALAC_REAUTH_NOTE4' => 'Sie können eine autorisierte Zahlung <em>einmal</em> auf bis zu 115 %% des ursprünglich autorisierten Betrags (%s) erneut autorisieren, wobei die Erhöhung 75 EUR nicht überschreiten darf.',
     
-'MODULE_PAYMENT_PAYPALAC_REAUTH_ORIGINAL' => 'Ursprünglicher Betrag:',
+    'MODULE_PAYMENT_PAYPALAC_REAUTH_ORIGINAL' => 'Ursprünglicher Betrag:',
     'MODULE_PAYMENT_PAYPALAC_REAUTH_NEW_AMOUNT' => 'Autorisierter Betrag:',
     
-'MODULE_PAYMENT_PAYPALAC_REAUTH_DAYS_FROM_LAST' => 'Tage seit der letzten Autorisierung:',
+    'MODULE_PAYMENT_PAYPALAC_REAUTH_DAYS_FROM_LAST' => 'Tage seit der letzten Autorisierung:',
     'MODULE_PAYMENT_PAYPALAC_REAUTH_NOT_POSSIBLE' => 'Die Bestellung kann nicht erneut autorisiert werden, da eine Zahlungsfrist aktiv ist.',
     
-'MODULE_PAYMENT_PAYPALAC_REAUTH_PARAM_ERROR' => 'Beim Versuch, diese Bestellung erneut zu autorisieren, wurden ungültige Parameter angegeben (CP %u); bitte versuchen Sie es erneut.',
+    'MODULE_PAYMENT_PAYPALAC_REAUTH_PARAM_ERROR' => 'Beim Versuch, diese Bestellung erneut zu autorisieren, wurden ungültige Parameter angegeben (CP %u); bitte versuchen Sie es erneut.',
     'MODULE_PAYMENT_PAYPALAC_REAUTH_ERROR' => 'Bei der Autorisierung der Transaktion ist ein Problem aufgetreten.',
     
-'MODULE_PAYMENT_PAYPALAC_REAUTH_TOO_SOON' => 'Eine erneute Autorisierung ist ab dem 4. bis zum 29. Tag nach dem Datum der ursprünglichen Autorisierung nur einmal zulässig.',
+    'MODULE_PAYMENT_PAYPALAC_REAUTH_TOO_SOON' => 'Eine erneute Autorisierung ist ab dem 4. bis zum 29. Tag nach dem Datum der ursprünglichen Autorisierung nur einmal zulässig.',
 
     'MODULE_PAYMENT_PAYPALAC_REAUTH_COMPLETE' => 'Eine erneute Autorisierung in Höhe von %s wurde abgeschlossen.',
 
@@ -345,20 +345,20 @@ $define = [
     'MODULE_PAYMENT_PAYPALAC_CAPTURE_INSTRUCTIONS' => 'Um den ausstehenden Betrag für diese Bestellung ganz oder teilweise einzuziehen, geben Sie unten den &quot; Betrag“ unten ein, geben Sie an, ob dies die <b>letzte</b> Abbuchung für die Bestellung ist, und klicken Sie auf die Schaltfläche „Abbuchung“.',
     'MODULE_PAYMENT_PAYPALAC_CAPTURE_FINAL_TEXT' => 'Letzte Abbuchung?',
     
-'MODULE_PAYMENT_PAYPALAC_CAPTURE_REMAINING' => 'Restbetrag einziehen?',
+    'MODULE_PAYMENT_PAYPALAC_CAPTURE_REMAINING' => 'Restbetrag einziehen?',
     'MODULE_PAYMENT_PAYPALAC_CAPTURED_SO_FAR' => 'Bisher eingezogen:',
     
-'MODULE_PAYMENT_PAYPALAC_REMAINING_TO_CAPTURE' => 'Noch zu verbuchen:',
+    'MODULE_PAYMENT_PAYPALAC_REMAINING_TO_CAPTURE' => 'Noch zu verbuchen:',
     'MODULE_PAYMENT_PAYPALAC_CAPTURE_DEFAULT_MESSAGE' => 'Vielen Dank für Ihre Bestellung.',
     'MODULE_PAYMENT_PAYPALAC_CAPTURE_PARAM_ERROR' => 'Beim Versuch, den Betrag für diese Bestellung zu erfassen, wurden ungültige Parameter angegeben (CP %u); bitte versuchen Sie es erneut.',
     
-'MODULE_PAYMENT_PAYPALAC_CAPTURE_ERROR' => 'Beim Einziehen der Transaktion ist ein Problem aufgetreten.',
+    'MODULE_PAYMENT_PAYPALAC_CAPTURE_ERROR' => 'Beim Einziehen der Transaktion ist ein Problem aufgetreten.',
     'MODULE_PAYMENT_PAYPALAC_CAPTURE_AMOUNT' => 'Der eingezogene Betrag muss größer als null sein, es sei denn, Sie ziehen den Restbetrag ein.',
     
-'MODULE_PAYMENT_PAYPALAC_CAPTURE_NO_REMAINING' => 'Alle autorisierten Beträge für diese Bestellung wurden erfolgreich abgebucht.',
+    'MODULE_PAYMENT_PAYPALAC_CAPTURE_NO_REMAINING' => 'Alle autorisierten Beträge für diese Bestellung wurden erfolgreich abgebucht.',
     'MODULE_PAYMENT_PAYPALAC_CAPTURE_COMPLETE' => 'Die Zahlung für Bestellung Nr. %u wurde abgebucht.',
     
-'MODULE_PAYMENT_PAYPALAC_PARTIAL_CAPTURE' => 'Teilweise abgebucht.',
+    'MODULE_PAYMENT_PAYPALAC_PARTIAL_CAPTURE' => 'Teilweise abgebucht.',
     'MODULE_PAYMENT_PAYPALAC_FINAL_CAPTURE' => 'Endgültige Abbuchung.',
 
     // -----
@@ -367,14 +367,14 @@ $define = [
     'MODULE_PAYMENT_PAYPALAC_VOID_TITLE' => 'Autorisierung stornieren',
     'MODULE_PAYMENT_PAYPALAC_VOID_INSTRUCTIONS' => 'Um diese Transaktion zu stornieren, geben Sie die „Autorisierungs-ID“ in das untenstehende Eingabefeld ein bzw. kopieren Sie sie dorthin und klicken Sie auf die Schaltfläche „Stornieren“.',
     
-'MODULE_PAYMENT_PAYPALAC_VOID_AUTH_ID' => 'Autorisierungs-ID:',
+    'MODULE_PAYMENT_PAYPALAC_VOID_AUTH_ID' => 'Autorisierungs-ID:',
     'MODULE_PAYMENT_PAYPALAC_VOID_DEFAULT_MESSAGE' => 'Transaktion storniert.',
     'MODULE_PAYMENT_PAYPALAC_VOID_PARAM_ERROR' => 'Beim Versuch, eine Autorisierung für diese Bestellung zu stornieren, wurden ungültige Parameter angegeben; bitte versuchen Sie es erneut.',
     
-'MODULE_PAYMENT_PAYPALAC_VOID_BAD_AUTH_ID' => 'Es kann nur die <em>primäre</em> Autorisierung einer Bestellung storniert werden; bitte versuchen Sie es erneut.',
+    'MODULE_PAYMENT_PAYPALAC_VOID_BAD_AUTH_ID' => 'Es kann nur die <em>primäre</em> Autorisierung einer Bestellung storniert werden; bitte versuchen Sie es erneut.',
     'MODULE_PAYMENT_PAYPALAC_VOID_ERROR' => 'Beim Stornieren der Transaktion ist ein Problem aufgetreten.',
     
-'MODULE_PAYMENT_PAYPALAC_VOID_MEMO' => 'Transaktion von %1$s storniert.',
+    'MODULE_PAYMENT_PAYPALAC_VOID_MEMO' => 'Transaktion von %1$s storniert.',
     'MODULE_PAYMENT_PAYPALAC_VOID_INVALID_TXN_ID' => 'Die von Ihnen eingegebene Transaktions-ID (%1$s) wurde nicht gefunden; bitte versuchen Sie es erneut.',
     'MODULE_PAYMENT_PAYPALAC_VOID_COMPLETE' => 'Die Zahlungsautorisierung für die Bestellung Nr. %u wurde storniert.',
 ];
