@@ -7,7 +7,7 @@
  * @copyright Copyright 2026 PayPal Advanced Checkout contributors
  * @copyright Copyright 2003-2026 Zen Cart Development Team 
  * @license https://www.zen-cart-pro.at/license/3_0.txt GNU General Public License V3.0
- * @version $Id: paypalac.php 2026-12-21 08:50:14Z webchills $
+ * @version $Id: paypalac.php 2026-12-21 10:08:14Z webchills $
  */
 /**
  * Load the support class' auto-loader.
@@ -3551,8 +3551,37 @@ class paypalac extends base
                ('Debug Modus', 'MODULE_PAYMENT_PAYPALAC_DEBUGGING', 'Möchten Sie den Debug-Modus aktivieren?<br><br>Off = kein Logfile<br>Alerts Only = Logfile bei Transaktionsfehlern<br>Log File = Detaillierte Logfiles für alle Transaktionen<br>Log and Email = Ein vollständiges detailliertes Protokoll der fehlgeschlagenen Transaktionen wird dem Shopinhaber per E-Mail zugesandt.<br><br>Zur Fehleranalye ist die Einstellung Log File sinnvoll. Log and Email führt zu extrem vielen Emails.<br>', 43, NOW(), NOW())
      ");
 
-
-
+        // -----
+        // Make sure the PayPal table is up to date
+        // The columns final_capture and expiration_time do not exist in 1.5.7k German and must be added
+        // Some field lenghts are too short in 1.5.7k German and must be extended
+        //
+        // add new colums
+        //check if final_capture column already exists - if not add it
+        $sql ="SHOW COLUMNS FROM ".TABLE_PAYPAL." LIKE 'final_capture'";
+        $result = $db->Execute($sql);
+        if(!$result->RecordCount())
+        {
+        $sql = "ALTER TABLE ".TABLE_PAYPAL." ADD final_capture tinyint(1) NOT NULL DEFAULT 0";
+        $db->Execute($sql);
+        }    
+        //check if expiration_time column already exists - if not add it
+        $sql2 ="SHOW COLUMNS FROM ".TABLE_PAYPAL." LIKE 'expiration_time'";
+        $result2 = $db->Execute($sql2);
+        if(!$result2->RecordCount())
+        {
+        $sql2 = "ALTER TABLE ".TABLE_PAYPAL." ADD expiration_time datetime DEFAULT NULL";
+        $db->Execute($sql2);
+        }
+        // modify existing columns
+        $sql3 = "ALTER TABLE ".TABLE_PAYPAL." MODIFY pending_reason varchar(64) DEFAULT NULL";
+        $db->Execute($sql3);
+        $sql4 = "ALTER TABLE ".TABLE_PAYPAL." MODIFY address_zip varchar(64) DEFAULT NULL";
+        $db->Execute($sql4);
+        $sql5 = "ALTER TABLE ".TABLE_PAYPAL." MODIFY exchange_rate decimal(15,6) DEFAULT NULL";
+        $db->Execute($sql5);
+        $sql6 = "ALTER TABLE ".TABLE_PAYPAL." MODIFY notify_version varchar(20) NOT NULL DEFAULT ''";
+        $db->Execute($sql6);
         // -----
         // Make sure the shared PayPal transactions table exists.  The module's constructor
         // returns early while the module is not yet installed, so the common helper may not

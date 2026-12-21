@@ -7,7 +7,7 @@
  * @copyright Copyright 2026 PayPal Advanced Checkout contributors
  * @copyright Copyright 2003-2026 Zen Cart Development Team 
  * @license https://www.zen-cart-pro.at/license/3_0.txt GNU General Public License V3.0
- * @version $Id: paypalac_paylater.php 2026-12-20 15:05:14Z webchills $
+ * @version $Id: paypalac_paylater.php 2026-12-21 10:05:14Z webchills $
  */
 /**
  * Load the support class' auto-loader and common class.
@@ -1341,7 +1341,7 @@ class paypalac_paylater extends base
                 ('PayLater Minimum Order Amount', 'MODULE_PAYMENT_PAYPALAC_PAYLATER_MIN_AMOUNT', '30', 'Hide Pay Later when the order total is below this amount (in the customer''s checkout currency). PayPal''s Pay in 4 product is typically $30–$2,000 EUR, but limits can vary by merchant account and buyer eligibility.<br><b>Default: 30</b>', 6, 1, NULL, NULL, now()),
                 ('PayLater Maximum Order Amount', 'MODULE_PAYMENT_PAYPALAC_PAYLATER_MAX_AMOUNT', '2000', 'Hide Pay Later when the order total exceeds this amount (in the customer''s checkout currency). PayPal may enforce a lower account-specific maximum; set this to match guidance from PayPal support if needed.<br><b>Default: 2000</b>', 6, 2, NULL, NULL, now()),
                 ('PayLater Messaging', 'MODULE_PAYMENT_PAYPALAC_PAYLATER_MESSAGING', 'Checkout, Shopping Cart, Product Pages', 'On which pages should PayPal PayLater messaging be displayed? (It will automatically not be displayed in regions where it is not available. Only available in USD, GBP, EUR, AUD.) When enabled, it will show the lower installment-based pricing for the presented product or cart amount. This may accelerate buying decisions.<br><b>Default: All</b>', 6, 0, 'zen_cfg_select_multioption([''Checkout'', ''Shopping Cart'', ''Product Pages'', ''Product Listings and Search Results''], ', NULL, now()),
-                ('Sort order of display.', 'MODULE_PAYMENT_PAYPALAC_PAYLATER_SORT_ORDER', '0', 'Sort order of display. Lowest is displayed first.', 6, 0, NULL, NULL, now()),
+                ('Sort order of display.', 'MODULE_PAYMENT_PAYPALAC_PAYLATER_SORT_ORDER', '5', 'Sort order of display. Lowest is displayed first.', 6, 0, NULL, NULL, now()),
                 ('Payment Zone', 'MODULE_PAYMENT_PAYPALAC_PAYLATER_ZONE', '0', 'If a zone is selected, only enable this payment method for that zone.', 6, 0, 'zen_cfg_pull_down_zone_classes(', 'zen_get_zone_class_title', now())" 
         );
         

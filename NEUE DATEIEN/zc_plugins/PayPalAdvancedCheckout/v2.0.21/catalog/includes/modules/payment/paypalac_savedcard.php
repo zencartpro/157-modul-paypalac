@@ -7,7 +7,7 @@
  * @copyright Copyright 2026 PayPal Advanced Checkout contributors
  * @copyright Copyright 2003-2026 Zen Cart Development Team 
  * @license https://www.zen-cart-pro.at/license/3_0.txt GNU General Public License V3.0
- * @version $Id: paypalac_savedcard.php 2026-12-20 15:05:14Z webchills $
+ * @version $Id: paypalac_savedcard.php 2026-12-21 10:05:14Z webchills $
  */
 /**
  * Load the support class' auto-loader and common class.
@@ -1192,7 +1192,7 @@ class paypalac_savedcard extends base
              VALUES
                 ('Module Version', 'MODULE_PAYMENT_PAYPALAC_SAVEDCARD_VERSION', '$current_version', 'Currently-installed module version.', 6, 0, 'zen_cfg_read_only(', NULL, now()),
                 ('Enable PayPal Saved Cards?', 'MODULE_PAYMENT_PAYPALAC_SAVEDCARD_STATUS', 'False', 'Do you want to enable PayPal Saved Card payments? Each saved card will appear as a separate payment option.<br><br><b>Note:</b> This module requires that PayPal Vault is enabled in the main PayPal module and that the Credit Card module is also installed.', 6, 0, 'zen_cfg_select_option([''True'', ''False'', ''Retired''], ', NULL, now()),
-                ('Sort order of display.', 'MODULE_PAYMENT_PAYPALAC_SAVEDCARD_SORT_ORDER', '0', 'Sort order of display. Lowest is displayed first. Each saved card will be displayed incrementally from this value.', 6, 0, NULL, NULL, now()),
+                ('Sort order of display.', 'MODULE_PAYMENT_PAYPALAC_SAVEDCARD_SORT_ORDER', '2', 'Sort order of display. Lowest is displayed first. Each saved card will be displayed incrementally from this value.', 6, 0, NULL, NULL, now()),
                 ('Payment Zone', 'MODULE_PAYMENT_PAYPALAC_SAVEDCARD_ZONE', '0', 'If a zone is selected, only enable this payment method for that zone.', 6, 0, 'zen_cfg_pull_down_zone_classes(', 'zen_get_zone_class_title', now())"
         );
         

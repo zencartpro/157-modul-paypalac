@@ -7,7 +7,7 @@
  * @copyright Copyright 2026 PayPal Advanced Checkout contributors
  * @copyright Copyright 2003-2026 Zen Cart Development Team 
  * @license https://www.zen-cart-pro.at/license/3_0.txt GNU General Public License V3.0
- * @version $Id: paypalac_creditcard.php 2026-12-20 15:05:14Z webchills $
+ * @version $Id: paypalac_creditcard.php 2026-12-21 10:05:14Z webchills $
  */
 /**
  * Load the support class' auto-loader and common class.
@@ -1695,7 +1695,7 @@ class paypalac_creditcard extends base
              VALUES
                 ('Module Version', 'MODULE_PAYMENT_PAYPALAC_CREDITCARD_VERSION', '$current_version', 'Currently-installed module version.', 6, 0, 'zen_cfg_read_only(', NULL, now()),
                 ('Enable PayPal Credit Cards?', 'MODULE_PAYMENT_PAYPALAC_CREDITCARD_STATUS', 'False', 'Do you want to enable PayPal Credit Cards payments?', 6, 0, 'zen_cfg_select_option([''True'', ''False'', ''Retired''], ', NULL, now()),
-                ('Sort order of display.', 'MODULE_PAYMENT_PAYPALAC_CREDITCARD_SORT_ORDER', '0', 'Sort order of display. Lowest is displayed first.', 6, 0, NULL, NULL, now()),
+                ('Sort order of display.', 'MODULE_PAYMENT_PAYPALAC_CREDITCARD_SORT_ORDER', '1', 'Sort order of display. Lowest is displayed first.', 6, 0, NULL, NULL, now()),
                 ('Payment Zone', 'MODULE_PAYMENT_PAYPALAC_CREDITCARD_ZONE', '0', 'If a zone is selected, only enable this payment method for that zone.', 6, 0, 'zen_cfg_pull_down_zone_classes(', 'zen_get_zone_class_title', now()),
                 ('Accepted Card Brands', 'MODULE_PAYMENT_PAYPALAC_CREDITCARD_ACCEPTED_CARDS', 'amex,discover,jcb,maestro,mastercard,solo,visa', 'Select the card brands you accept for PayPal Advanced Card Fields. These selections control which card logos are displayed on the saved cards add form.', 6, 0, 'zen_cfg_select_multioption([\'amex\', \'discover\', \'jcb\', \'maestro\', \'mastercard\', \'solo\', \'visa\'], ', NULL, now()),
                 ('Show Save Card Checkbox', 'MODULE_PAYMENT_PAYPALAC_CREDITCARD_SHOW_SAVE_CARD_CHECKBOX', 'True', 'Display the \"Save Card\" checkbox during checkout? If disabled, customers will not see the option to save their card for future use. Note: For orders containing subscriptions, a notice will still be displayed that the card will be saved.', 6, 0, 'zen_cfg_select_option([''True'', ''False''], ', NULL, now())"
