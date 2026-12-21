@@ -7,7 +7,7 @@
  * @copyright Copyright 2026 PayPal Advanced Checkout contributors
  * @copyright Copyright 2003-2026 Zen Cart Development Team 
  * @license https://www.zen-cart-pro.at/license/3_0.txt GNU General Public License V3.0
- * @version $Id: PaymentLanguage.php 2026-12-20 17:15:14Z webchills $
+ * @version $Id: PaymentLanguage.php 2026-12-21 15:15:14Z webchills $
  */
 /**
  * Shared payment-module language loader for PayPal Advanced Checkout.
@@ -46,7 +46,7 @@ class PaymentLanguage
 
     protected static function determineLanguage(): string
     {
-        $fallback = 'english';
+        $fallback = 'german';
         if (defined('IS_ADMIN_FLAG') && IS_ADMIN_FLAG === true) {
             return $_SESSION['admin_language'] ?? $fallback;
         }

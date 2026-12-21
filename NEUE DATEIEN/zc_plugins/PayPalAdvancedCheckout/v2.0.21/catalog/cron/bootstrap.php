@@ -1,7 +1,13 @@
 <?php
 /**
- * @copyright Copyright 2023-2026 PayPal Advanced Checkout contributors
- * @license https://www.zen-cart.com/license/2_0.txt GNU Public License V2.0
+ * PayPal Advanced Checkout for Zen Cart German 1.5.7k
+ * Zen Cart German Specific (zencartpro adaptations) 
+ * Zen Cart German Version - www.zen-cart-pro.at
+ * @copyright Copyright 2026 Numinix (www.numinix.com)
+ * @copyright Copyright 2026 PayPal Advanced Checkout contributors
+ * @copyright Copyright 2003-2026 Zen Cart Development Team 
+ * @license https://www.zen-cart-pro.at/license/3_0.txt GNU General Public License V3.0
+ * @version $Id: bootstrap.php 2026-12-21 15:23:14Z webchills $
  */
 /**
  * Shared CLI bootstrap for PayPal Advanced Checkout cron jobs.

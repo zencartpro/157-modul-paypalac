@@ -7,7 +7,7 @@
  * @copyright Copyright 2026 PayPal Advanced Checkout contributors
  * @copyright Copyright 2003-2026 Zen Cart Development Team 
  * @license https://www.zen-cart-pro.at/license/3_0.txt GNU General Public License V3.0
- * @version $Id: paypal.common.php 2026-12-20 15:05:14Z webchills $
+ * @version $Id: paypal.common.php 2026-12-21 15:24:14Z webchills $
  */
 /**
  * PayPalCommon
@@ -514,9 +514,9 @@ class PayPalCommon {
      * @return void
      */
     public function loadWalletLanguageFile($code) {
-        $language = $_SESSION['language'] ?? 'english';
+        $language = $_SESSION['language'] ?? 'german';
         if (IS_ADMIN_FLAG === true) {
-            $language = $_SESSION['admin_language'] ?? 'english';
+            $language = $_SESSION['admin_language'] ?? 'german';
         }
         
         $langFile = DIR_FS_CATALOG . rtrim(DIR_WS_LANGUAGES, '/') . '/' . $language . '/modules/payment/lang.' . $code . '.php';

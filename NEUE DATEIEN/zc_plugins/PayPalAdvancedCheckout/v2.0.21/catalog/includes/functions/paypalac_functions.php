@@ -7,13 +7,13 @@
  * @copyright Copyright 2026 PayPal Advanced Checkout contributors
  * @copyright Copyright 2003-2026 Zen Cart Development Team 
  * @license https://www.zen-cart-pro.at/license/3_0.txt GNU General Public License V3.0
- * @version $Id: paypalac_functions.php 2026-12-20 15:05:14Z webchills $
+ * @version $Id: paypalac_functions.php 2026-12-21 15:23:14Z webchills $
  */
 
 if (!function_exists('paypalac_wallet_load_language_file')) {
     function paypalac_wallet_load_language_file($basename)
     {
-        $language = $_SESSION['language'] ?? 'english';
+        $language = $_SESSION['language'] ?? 'german';
         $modernPath = DIR_WS_LANGUAGES . $language . '/lang.' . $basename . '.php';
         $legacyPath = DIR_WS_LANGUAGES . $language . '/' . $basename . '.php';
 
